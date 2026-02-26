@@ -1,0 +1,507 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+/*GENERAL*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Inter", Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  position: relative;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #828282;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+/*HEADER*/
+.headerGob {
+  position: absolute;
+  width: 100%;
+  height: 60px;
+  left: 0;
+  top: 0;
+  background: #611232;
+  z-index: 10; /* Ensures it's on top */
+}
+
+.headerGob > img {
+  position: absolute;
+  width: 100px;
+  left: 24px;
+  top: 10px;
+}
+
+.headerBackground1 {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 80px;
+  width: 1200px;
+  background: #d9d9d9;
+  z-index: 1;
+}
+.headerC20 {
+  position: absolute;
+  width: 1314px;
+  height: 613px;
+  left: 25px;
+  top: 0px;
+
+  background: #d9d9d9;
+}
+
+.headerGeneral {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 20px;
+  height: 32%; /* Optional, to align vertically */
+}
+.headerGeneral > h1 {
+  color: #611232;
+  font-size: 20px;
+}
+.headerGeneralc20 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 20px;
+  height: 8.5%; /* Optional, to align vertically */
+}
+.headerGeneralc20 > h1 {
+  color: #611232;
+  font-size: 20px;
+}
+
+.headerGeneralDefault {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 20px;
+  height: 10%; /* Optional, to align vertically */
+}
+.headerGeneralDefault > h1 {
+  color: #611232;
+  font-size: 20px;
+}
+.line {
+  position: absolute;
+  width: 1198px;
+  height: 0px;
+
+  top: 130px;
+
+  border: 1px solid #990000;
+}
+.line2 {
+  position: absolute;
+  width: 1198px;
+  height: 0px;
+
+  top: 58px;
+
+  border: 1px solid #990000;
+}
+.line3 {
+  position: absolute;
+  width: 1314px;
+  height: 0px;
+
+  top: 58px;
+
+  border: 1px solid #990000;
+}
+/*LOGIN*/
+.recuadro1 {
+  position: absolute;
+  width: 1000px;
+  height: 100px;
+  left: calc(50% - 1000px / 2);
+  top: 150px;
+
+  background: #ffffff;
+  border-radius: 29px;
+  z-index: 5;
+}
+.recuadro1 > h1 {
+  color: #404142;
+  font-weight: bolder;
+  text-align: center;
+  padding-top: 25px;
+}
+.recuadro2 {
+  position: absolute;
+  width: 517px;
+  height: 330px;
+  left: calc(50% - 517px / 2 - 241.5px);
+  top: 260px;
+
+  background: #ffffff;
+  border-radius: 29px;
+  z-index: 5;
+}
+.recuadro2 > h1 {
+  color: #404142;
+  font-weight: bolder;
+  text-align: center;
+  padding-top: 25px;
+}
+.botonIniciar {
+  position: absolute;
+  width: 205px;
+  height: 37px;
+  left: 150px;
+  top: 260px;
+  font-weight: bold;
+  background: #bbbbbb;
+  border-radius: 10px;
+  z-index: 1;
+}
+.botonIniciar:hover {
+  background-color: #ff9900;
+}
+.labelUsuario {
+  position: absolute;
+  color: #404142;
+  padding-left: 10px;
+  left: 10%;
+  top: 100px;
+}
+.inputUsuario {
+  position: absolute;
+  background-color: white;
+  border-color: 2px #404142;
+  width: 400px;
+  left: 50px;
+  top: 125px;
+  color: black;
+}
+.labelContrasena {
+  position: absolute;
+  color: #404142;
+  padding-left: 10px;
+  left: 10%;
+  top: 170px;
+}
+.inputUContrasena {
+  position: absolute;
+  background-color: white;
+  border-color: 2px #404142;
+  width: 400px;
+  left: 50px;
+  top: 195px;
+  color: black;
+}
+.recuadro3 {
+  position: absolute;
+  width: 457px;
+  height: 330px;
+  left: calc(50% - 457px / 2 + 271.5px);
+  top: 260px;
+
+  background: #ffffff;
+  border-radius: 29px;
+  z-index: 5;
+}
+.recuadro3 > h1 {
+  color: #404142;
+  font-weight: bolder;
+  font-size: 25px;
+  text-align: center;
+  margin-top: 15%;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+/*Botones Menú*/
+.menuBackground {
+  position: absolute;
+  width: 1129px;
+  top: 80px; /* Push it below the header */
+  left: calc(50% - 1129px / 2 - 2.5px);
+  bottom: 0; /* Stretch to bottom */
+  background: #ffffff;
+  border-radius: 29px 29px 0px 0px;
+  z-index: 5;
+}
+.menuBackground > h1 {
+  position: absolute;
+  font-size: large;
+  color: #611232;
+  top: 5%;
+  left: 42%;
+}
+.menuBackground > h2 {
+  position: absolute;
+  font-size: large;
+  color: #611232;
+  top: 17%;
+  left: 21%;
+}
+.menuBackground > h3 {
+  position: absolute;
+  font-size: large;
+  color: #611232;
+  top: 17%;
+  left: 70%;
+}
+
+.mainLayout {
+  position: relative;
+  top: 0;
+  height: 100vh; /* Full screen */
+}
+
+.botonMenu {
+  position: absolute;
+  width: 400px;
+  height: 40px;
+  background: #d9d9d9;
+  color: black;
+  border-color: #d9d9d9;
+  border-radius: 0px 10px 10px 0px;
+  border-style: none;
+}
+.botonMenu:hover {
+  border-color: black;
+  border-style: dotted;
+}
+.lineH {
+  position: absolute;
+  width: 1130px;
+  height: 0px;
+  left: 0px;
+  top: 84px;
+
+  border: 1px solid #990000;
+}
+.lineV {
+  position: absolute;
+  width: 450px;
+  height: 0px;
+  left: 350px;
+  top: 308px;
+
+  border: 1px solid #990000;
+  transform: rotate(89.91deg);
+}
+.periodo {
+  position: absolute;
+  width: 150px;
+  height: 50px;
+  left: 145px;
+  top: 130px;
+
+  background: #611232;
+  border-radius: 10px;
+}
+.periodo > h1 {
+  position: absolute;
+  font-size: small;
+  top: 27%;
+  left: 15%;
+}
+.periodoNumero {
+  /* Rectangle 24 */
+
+  box-sizing: border-box;
+
+  position: absolute;
+  width: 150px;
+  height: 50px;
+  left: 275px;
+  top: 130px;
+
+  background: white;
+  border: 3px solid #611232;
+  border-radius: 0px 10px 10px 0px;
+}
+.periodoNumero > h1 {
+  position: relative;
+  top: 6px;
+  left: 48px;
+  color: #611232;
+  font-size: large;
+}
+
+/*OTROS BOTONES*/
+.botonFuncion {
+  position: absolute;
+  color: #840d0a;
+  text-decoration: underline;
+  background: none;
+  border: none;
+  z-index: 1;
+}
+.botonFuncion:hover {
+  position: absolute;
+  color: #f09d02;
+  cursor: pointer;
+}
+
+/*C20s*/
+.c20background {
+  /* Rectangle 3 */
+
+  position: absolute;
+  width: 1300px;
+  height: 543px;
+  left: 32px;
+  top: 70px;
+
+  background: #ffffff;
+  border-radius: 29px 29px 0px 0px;
+}
+.recuadroC20 {
+  position: absolute;
+  width: 1000px;
+  height: 80px;
+  left: calc(50% - 1000px / 2);
+  top: 70px;
+
+  background: #ffffff;
+  border-radius: 29px;
+  z-index: 5;
+}
+.recuadroC20 > h1 {
+  color: #404142;
+  font-weight: bolder;
+  text-align: center;
+  padding-top: 15px;
+}
+
+.tabla {
+  position: absolute;
+  width: 1110px;
+  height: 100px;
+  left: calc(50% - 1110px / 2);
+  top: 170px;
+
+  background: #ffffff;
+  border-radius: 29px;
+  z-index: 5;
+}
+/*Actividades componentes */
+.actividades {
+  box-sizing: border-box;
+
+  position: absolute;
+  width: 90px;
+  height: 20px;
+  left: 130px;
+  top: 500px;
+  z-index: 1;
+
+  background: #d9d9d9;
+  border: 2px solid #000000;
+}
+.actividades > h1 {
+  font-size: 12px;
+  color: #000000;
+  font-weight: bolder;
+  text-align: center;
+}
+/*filaActividad*/
+.filaActividad {
+  position: absolute;
+}
+.seleccionador {
+  position: absolute;
+  font-size: 12px;
+  color: #000000;
+  border-style: solid;
+  border-color: #000000;
+  background-color: #d9d9d9;
+  text-align: center;
+  width: 370px;
+  height: 20px;
+  left: 130px;
+  z-index: 1;
+}
+.inputActividad {
+  position: absolute;
+  font-size: 12px;
+  color: #000000;
+  border-style: solid;
+  border-color: #000000;
+  left: 510px;
+  width: 130px;
+  background-color: #d9d9d9;
+  z-index: 1;
+}
+.contenedorHoras {
+  position: absolute;
+}
+.contenedorHora {
+  position: absolute;
+  top: 0px;
+  left: 650px;
+  z-index: 1;
+}
+.contenedorHora > input {
+  position: absolute;
+  font-size: 12px;
+  top: 0px;
+  color: #000000;
+  border-style: solid;
+  border-color: #000000;
+  width: 35px;
+  background-color: #d9d9d9;
+}
+.contenedorHora > h1 {
+  position: absolute;
+  left: 41px;
+  top: 0px;
+  font-size: 12px;
+  color: #000000;
+  z-index: 1;
+}
+.contenedorHora2 {
+  position: absolute;
+  top: 0px;
+  left: 705px;
+  z-index: 1;
+}
+.contenedorHora2 > input {
+  position: absolute;
+  font-size: 12px;
+  color: #000000;
+  border-style: solid;
+  top: 0px;
+  border-color: #000000;
+  width: 35px;
+  background-color: #d9d9d9;
+}
+.botonGuardar {
+  position: absolute;
+  width: 100px;
+  left: 1138px;
+  top: 473px;
+  font-weight: bold;
+  background: #bbbbbb;
+
+  z-index: 1;
+}
+.botonGuardar:hover {
+  background-color: #ff9900;
+}
+.botonDescargar {
+  width: 100px;
+  font-weight: bold;
+  background: #bbbbbb;
+
+  z-index: 2;
+}
+.botonDescargar:hover {
+  background: #ff9900;
+  z-index: 2;
+}

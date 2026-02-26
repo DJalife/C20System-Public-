@@ -1,0 +1,6 @@
+{
+  "watch": ["servidor"],
+  "ext": "js,json,ts",
+  "ignore": ["node_modules", "dist", "cliente"],
+  "exec": "node servidor/server.js"
+}
